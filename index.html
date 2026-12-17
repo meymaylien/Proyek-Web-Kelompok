@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Repositori Hasil Belajar Kelas X</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <header>
+        <h1>Web Repositori Hasil Belajar Kelas X</h1>
+        <p>Integrasi Materi Pengelolaan Sampah</p>
+    </header>
+
+    <main class="container">
+        <section>
+            <h2>Upload Hasil Belajar</h2>
+
+            <form class="upload-card" action="#" method="post"
+                enctype="multipart/form-data">
+
+                <div class="form-group">
+                    <label for="nama">Nama Murid:</label>
+                    <input type="text" id="nama" name="nama"
+                        placeholder="Masukkan nama lengkap" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="kelas">Kelas:</label>
+                    <input type="text" id="kelas" name="kelas"
+                        placeholder="Contoh: X PPLG 1" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="mapel">Mata Pelajaran:</label>
+                    <select id="mapel" name="mapel" required>
+                        <option value="">-- Pilih Mata Pelajaran --</option>
+                        <option>PIPAS</option>
+                        <option>Sejarah</option>
+                        <option>PABP</option>
+                        <option>Informatika</option>
+                        <option>Matematika</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="judul">
+                        Judul Tugas / Ringkasan Materi:
+                    </label>
+                    <input type="text" id="judul" name="judul"
+                        placeholder="Judul tugas terkait pengelolaan sampah"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="catatan">
+                        Hasil Pemahaman / Catatan Belajar:
+                    </label>
+                    <textarea id="catatan" name="catatan" rows="4"
+                        placeholder="Tuliskan pemahaman kamu tentang materi ini..."
+                        required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="file">
+                        Unggah Berkas/Foto Hasil Karya:
+                    </label>
+                    <input type="file" id="file" name="file"
+                        accept=".pdf,.doc,.docx,.ppt,.pptx,.jpg,.jpeg,.png">
+                </div>
+
+                <button type="submit">
+                    Simpan & Display Karya
+                </button>
+
+            </form>
+        </section>
+
+        <section class="results-section">
+            <h2>Daftar Hasil Belajar Siswa</h2>
+
+            <div class="results-list">
+
+                <div class="result-card">
+                    <span class="badge pipas">PIPAS</span>
+                    <h3>Analisis Dampak Sampah Plastik terhadap Lingkungan</h3>
+                    <p class="meta">
+                        Oleh: Artasya | Kelas: X PPLG 1
+                    </p>
+                    <p>
+                        Pengelolaan sampah daur ulang dapat mengurangi
+                        limbah di TPS sebesar 30%. Sampah anorganik
+                        seperti botol bekas diolah menjadi kerajinan...
+                    </p>
+                </div>
+
+                <div class="result-card">
+                    <span class="badge sejarah">Sejarah</span>
+                    <h3>
+                        Sejarah Penanganan Sampah dari Masa ke Masa di Indonesia
+                    </h3>
+                    <p class="meta">
+                        Oleh: Mila | Kelas: X PPLG 2
+                    </p>
+                    <p>
+                        Studi mengenai bagaimana masyarakat zaman dahulu
+                        memanfaatkan sampah organik sebagai pupuk alami
+                        sebelum maraknya penggunaan kantong plastik...
+                    </p>
+                </div>
+
+                <div class="result-card">
+                    <span class="badge pabp">PABP</span>
+                    <h3>
+                        Tinjauan Etika dan Kebersihan Lingkungan
+                        dalam Pandangan Agama
+                    </h3>
+                    <p class="meta">
+                        Oleh: Tubagus | Kelas: X PPLG 1
+                    </p>
+                    <p>
+                        Kebersihan sebagian dari iman. Mengelola sampah
+                        rumah tangga dengan baik adalah bentuk tanggung
+                        jawab moral terhadap sesama manusia dan alam...
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="group-info">
+                <h4>Kelompok 4</h4>
+                <p>126115 - Azzahra Indraqalilla Maylien Sofyan</p>
+                <p>12611526 - Balqis Anindia Imron</p>
+                <p>12611531 - Bunga Nur Anisa</p>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>
